@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that enables Claude Desktop to interact with MySQL databases directly. This server allows Claude to query, analyze, and manage your MySQL databases through natural language.
 
+<a href="https://glama.ai/mcp/servers/@Himanshu-Agg12/mcp-mysql-lens">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Himanshu-Agg12/mcp-mysql-lens/badge" alt="mcp-mysql-lens MCP server" />
+</a>
+
 ## Features
 
 - 🔍 **Query Execution**: Run SQL queries directly from Claude Desktop
@@ -176,7 +180,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Inspired by [dpflucas mysql server](https://github.com/dpflucas/mysql-mcp-server)
 
 ---
-
-
-
-
